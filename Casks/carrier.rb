@@ -1,12 +1,12 @@
 cask "carrier" do
-  version "0.30.0"
+  version "0.31.0"
 
   on_arm do
-    sha256 "fd23cbac5d6e484b55df6b6d59ecbc008434f095a0b1b7d076cb43ead5913f99"
+    sha256 "faddaeec0925a14a01488f310f9a0e72835904b041df07a7a116c686b1948386"
     url "https://github.com/AshuLab/carrier/releases/download/v#{version}/Carrier-#{version}.zip"
   end
   on_intel do
-    sha256 "f493b480461eeb45348ace8d52c50ac99196486cbd7efe3b343e4dd7f9bbc7c2"
+    sha256 "95d6b63e5a7d9cc47b8f16b86eb1d19112168f285ed55431c9b6926ee76f50e3"
     url "https://github.com/AshuLab/carrier/releases/download/v#{version}/Carrier-#{version}-intel.zip"
   end
 
