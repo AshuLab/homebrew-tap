@@ -1,8 +1,8 @@
 class Carrier < Formula
   desc "Autonomous epic orchestrator: ships and reviews Solve epics with AI agents"
   homepage "https://github.com/AshuLab/carrier"
-  url "https://registry.npmjs.org/@ashulab/carrier/-/carrier-0.33.0.tgz"
-  sha256 "3adef13b3e835af9978eb7d26e52abcdba8ab8c775b6b7ed2b91a62bb0fd3e2f"
+  url "https://registry.npmjs.org/@ashulab/carrier/-/carrier-0.34.0.tgz"
+  sha256 "06b2199179fc5ee5cbb4ceaefc123e858e6bd2c181ce2d9e60103f0203e2a254"
   license "MIT"
 
   depends_on "gh"
