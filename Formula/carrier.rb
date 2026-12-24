@@ -8,23 +8,23 @@ class Carrier < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/AshuLab/carrier/releases/download/v0.39.0/carrier-server-0.39.0-darwin-arm64.tar.gz"
-      sha256 "4399f827aafc707fcb0fc4260d5ed9d8531789b14660f37408ac90ca3f78d391"
+      url "https://github.com/AshuLab/carrier/releases/download/v0.41.0/carrier-server-0.41.0-darwin-arm64.tar.gz"
+      sha256 "37b8132d5ec7c0edc58379699269fc1dd58c2c28c04f3782fe66fbbdc82bca9a"
     end
     on_intel do
-      url "https://github.com/AshuLab/carrier/releases/download/v0.39.0/carrier-server-0.39.0-darwin-x64.tar.gz"
-      sha256 "eec925bb23dc52b9f94d4f3b5362c563b7fade587617e8bb57e2e7f6f886b186"
+      url "https://github.com/AshuLab/carrier/releases/download/v0.41.0/carrier-server-0.41.0-darwin-x64.tar.gz"
+      sha256 "09497ad0e606fd23e6be14e66326a18a162c52d200330dd5a79ef829611132dd"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/AshuLab/carrier/releases/download/v0.39.0/carrier-server-0.39.0-linux-arm64.tar.gz"
-      sha256 "6ef5f607d2853b66bf23b35143a0ba0fbe2370c9a2b44d7eb2415cc9388c8103"
+      url "https://github.com/AshuLab/carrier/releases/download/v0.41.0/carrier-server-0.41.0-linux-arm64.tar.gz"
+      sha256 "e3f03f22c19737f7f614895a93c3c1dac903d4793f1cba3519162a04e7ec1f10"
     end
     on_intel do
-      url "https://github.com/AshuLab/carrier/releases/download/v0.39.0/carrier-server-0.39.0-linux-x64.tar.gz"
-      sha256 "dcd529ff0a5ea807fff3849df312d7173da6f89707f972d7fc50f95a610e7a03"
+      url "https://github.com/AshuLab/carrier/releases/download/v0.41.0/carrier-server-0.41.0-linux-x64.tar.gz"
+      sha256 "f988a1e24f78b8f45bdb4c50d5022d894c6308595353448d9820867a2fab82db"
     end
   end
 
