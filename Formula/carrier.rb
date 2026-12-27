@@ -1,5 +1,5 @@
 class Carrier < Formula
-  desc "Autonomous epic orchestrator: ships and reviews Solve epics with AI agents"
+  desc "Run Claude Code, Codex and Antigravity on your own machines, live or unattended"
   homepage "https://github.com/AshuLab/carrier"
   license "MIT"
 
@@ -8,23 +8,23 @@ class Carrier < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/AshuLab/carrier/releases/download/v0.43.0/carrier-server-0.43.0-darwin-arm64.tar.gz"
-      sha256 "760cf96b35818113ddf0f967092522e8fe8690f41fc03a16990c255aa70c317a"
+      url "https://github.com/AshuLab/carrier/releases/download/v0.44.0/carrier-server-0.44.0-darwin-arm64.tar.gz"
+      sha256 "d59bdc5c5f5b64e91550b9bb04700f826d3660257b4291aa46da0e8052bd9f11"
     end
     on_intel do
-      url "https://github.com/AshuLab/carrier/releases/download/v0.43.0/carrier-server-0.43.0-darwin-x64.tar.gz"
-      sha256 "243e19ae6ba9cacfa68cf57885f22fb0fd99e178d11077051b2a6119a129f54c"
+      url "https://github.com/AshuLab/carrier/releases/download/v0.44.0/carrier-server-0.44.0-darwin-x64.tar.gz"
+      sha256 "163bf3d47572823eaaa15dc89a572c8a64932b083e7cde82e080507e02061c35"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/AshuLab/carrier/releases/download/v0.43.0/carrier-server-0.43.0-linux-arm64.tar.gz"
-      sha256 "67c6d47a8a41ec1bc35a0034a60f7ed4ba2cd9370b47ff36dcfd617bc4dcda84"
+      url "https://github.com/AshuLab/carrier/releases/download/v0.44.0/carrier-server-0.44.0-linux-arm64.tar.gz"
+      sha256 "550582c221069171456d51bdce192e512c6fa7b174404badc2ed42acd7e4899a"
     end
     on_intel do
-      url "https://github.com/AshuLab/carrier/releases/download/v0.43.0/carrier-server-0.43.0-linux-x64.tar.gz"
-      sha256 "15f37d75c07a117ec4e3defda4ebc31cd1dd3bbb87c1b84d8509b09884c8e9f8"
+      url "https://github.com/AshuLab/carrier/releases/download/v0.44.0/carrier-server-0.44.0-linux-x64.tar.gz"
+      sha256 "9c77cd3020f4b716c1bdf24bc56bae2f17f5b8c43c3e2d7f831c91aa3cde3170"
     end
   end
 
