@@ -8,29 +8,29 @@ class Carrier < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/AshuLab/carrier/releases/download/v0.45.0/carrier-server-0.45.0-darwin-arm64.tar.gz"
-      sha256 "25d85ddd099dae61ca5ca7cc118ab912dcbfae589ac25ff3f9a6f0a2efb210b6"
+      url "https://github.com/AshuLab/carrier/releases/download/v0.46.0/carrier-server-0.46.0-darwin-arm64.tar.gz"
+      sha256 "b0f020a738e9558503ee285daba0ebc57bd83f9e8e15d8a726e08d7070103be1"
     end
     on_intel do
-      url "https://github.com/AshuLab/carrier/releases/download/v0.45.0/carrier-server-0.45.0-darwin-x64.tar.gz"
-      sha256 "986e57c0b20c0564d4100506a8496ac93189cc4b20e58fcac3a76c83ba50e2ca"
+      url "https://github.com/AshuLab/carrier/releases/download/v0.46.0/carrier-server-0.46.0-darwin-x64.tar.gz"
+      sha256 "67cd9e765a1f057c7f83470207bcbab8660ca5df64818c9ed24444e3b5c39c89"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/AshuLab/carrier/releases/download/v0.45.0/carrier-server-0.45.0-linux-arm64.tar.gz"
-      sha256 "f7e81ebbc749c652967e4536a774770c3770b50533d41af4838da11502ff2ea4"
+      url "https://github.com/AshuLab/carrier/releases/download/v0.46.0/carrier-server-0.46.0-linux-arm64.tar.gz"
+      sha256 "80ce0cde4a9e5168fc325a64fd199c691701a4b99985fe1c3288235896660193"
     end
     on_intel do
-      url "https://github.com/AshuLab/carrier/releases/download/v0.45.0/carrier-server-0.45.0-linux-x64.tar.gz"
-      sha256 "81b82cede14fa6050ca1ce146f272f18f5f023ea2c496515e26bfc058028c3dc"
+      url "https://github.com/AshuLab/carrier/releases/download/v0.46.0/carrier-server-0.46.0-linux-x64.tar.gz"
+      sha256 "fb3b8c81d42ba0e9e68173ed4115b465bc339e939279c350825c15babe8f413c"
     end
   end
 
   def install
-    # the executable loads sqlite.node from beside its real path, so both stay together in libexec
-    libexec.install "bin/carrier", "bin/sqlite.node"
+    # the executable loads its addons and their libraries from beside its real path, so all stay together in libexec
+    libexec.install Dir["bin/*"]
     bin.install_symlink libexec/"carrier"
   end
 
